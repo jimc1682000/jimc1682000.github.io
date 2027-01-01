@@ -172,7 +172,7 @@ jobs:
       # 只跑四個代表頁：首頁、列表、單篇、名片（全站 117 頁跑 Lighthouse 太慢）。
       - name: Lighthouse CI
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           urls: |
             http://localhost:4321/
